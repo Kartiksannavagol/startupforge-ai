@@ -1,0 +1,8 @@
+export { LogoStrip } from './index.jsx'
+export { Features } from './index.jsx'
+export { LiveDemo } from './index.jsx'
+export { Workflow } from './index.jsx'
+export { Testimonials } from './index.jsx'
+export { Pricing } from './index.jsx'
+export { CTA } from './index.jsx'
+export { Footer } from './index.jsx'
